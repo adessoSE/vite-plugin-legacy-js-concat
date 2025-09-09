@@ -5,7 +5,7 @@ The plugin creates a virtual module to import in your Vite app. This is useful f
 
 ## Installation
     
-    npm install vite-plugin-legacy-js-concat --save-dev
+    npm install @adesso-se/vite-plugin-legacy-js-concat --save-dev
 
 ## Example
 An old Gulp setup might bundle scripts with dependencies like this:
@@ -24,7 +24,7 @@ To migrate this to Vite, add the plugin to `vite.config.js`. The order of files 
 
 ```javascript
 import { defineConfig } from 'vite';
-import { legacyConcat } from 'vite-plugin-legacy-js-concat';
+import { legacyConcat } from '@adesso-se/vite-plugin-legacy-js-concat';
 
 export default defineConfig({
 // ...
