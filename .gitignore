@@ -143,3 +143,6 @@ vite.config.ts.timestamp-*
 
 # LLM
 context.txt
+
+# Mac
+.DS_Store
