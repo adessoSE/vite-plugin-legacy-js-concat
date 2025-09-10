@@ -3,9 +3,15 @@
 Concatenates legacy, non-module JavaScript files in a specific order.
 The plugin creates a virtual module to import in your Vite app. This is useful for migrating old Gulp projects to Vite without immediately refactoring the code. A proper refactor is still the best long-term solution.
 
+Consider it if your JavaScript requires:
+
+- **Global Scope**: Your scripts depend on global variables (window).
+- **Strict Order**: Your files must execute in a specific sequence.
+- **Simple Bundling**: You need to concatenate files without ES module conversion.
+
 ## Installation
     
-    npm install @adesso-se/vite-plugin-legacy-js-concat --save-dev
+    npm install vite-plugin-legacy-js-concat --save-dev
 
 ## Example
 An old Gulp setup might bundle scripts with dependencies like this:
@@ -24,7 +30,7 @@ To migrate this to Vite, add the plugin to `vite.config.js`. The order of files 
 
 ```javascript
 import { defineConfig } from 'vite';
-import { legacyConcat } from '@adesso-se/vite-plugin-legacy-js-concat';
+import { legacyConcat } from 'vite-plugin-legacy-js-concat';
 
 export default defineConfig({
 // ...
