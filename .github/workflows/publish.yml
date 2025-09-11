@@ -19,7 +19,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v5
         with:
-          node-version: '18'
+          node-version: '22'
           registry-url: 'https://registry.npmjs.org'
 
       - name: Install dependencies
@@ -41,7 +41,7 @@ jobs:
       
     environment:
       name: npm-publish
-      url: https://www.npmjs.com/package/@adesso-se/vite-plugin-legacy-js-concat
+      url: https://www.npmjs.com/package/@adesso-se/@adesso_se/vite-plugin-legacy-js-concat
 
     steps:
       - name: Checkout repository
@@ -50,13 +50,13 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v5
         with:
-          node-version: '18'
+          node-version: '22'
           registry-url: 'https://registry.npmjs.org'
 
       - name: Install dependencies
         run: npm ci
 
       - name: Publish package to NPM
-        run: npm publish --access public
+        run: npm publish  --provenance --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}

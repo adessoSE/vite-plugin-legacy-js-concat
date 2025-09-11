@@ -3,7 +3,7 @@ import { legacyConcat } from "../src/vite-plugin-legacy-js-concat";
 import fs from "fs";
 import path from "path";
 
-describe("vite-plugin-legacy-js-concat", () => {
+describe("@adesso_se/vite-plugin-legacy-js-concat", () => {
   const files = [
     "test/app/js/config.js",
     "test/app/js/helpers.js",
@@ -12,7 +12,7 @@ describe("vite-plugin-legacy-js-concat", () => {
   const plugin = legacyConcat({ files });
 
   it("should have the correct name", () => {
-    expect(plugin.name).toBe("vite-plugin-legacy-js-concat");
+    expect(plugin.name).toBe("@adesso_se/vite-plugin-legacy-js-concat");
   });
 
   it("should resolve the virtual module id", () => {
@@ -44,7 +44,7 @@ describe("vite-plugin-legacy-js-concat", () => {
 
     const loadFn = () => pluginWithInvalidFile.load("\0virtual:legacy-bundle");
     expect(loadFn).toThrow(
-      `[vite-plugin-legacy-js-concat] File not found: ${nonExistentFile}`
+      `[@adesso_se/vite-plugin-legacy-js-concat] File not found: ${nonExistentFile}`
     );
 
     const mockContext = {
@@ -54,7 +54,7 @@ describe("vite-plugin-legacy-js-concat", () => {
     pluginWithInvalidFile.buildStart.call(mockContext);
 
     expect(mockContext.error).toHaveBeenCalledWith(
-      `[vite-plugin-legacy-js-concat] File not found: ${nonExistentFile}`
+      `[@adesso_se/vite-plugin-legacy-js-concat] File not found: ${nonExistentFile}`
     );
   });
 });
