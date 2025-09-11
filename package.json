@@ -1,6 +1,6 @@
 {
   "name": "@adesso-se/vite-plugin-legacy-js-concat",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Concatenate legacy JavaScript files in a specific order into a single bundle for Vite, replacement for gulp-concat.",
   "main": "src/vite-plugin-legacy-js-concat.js",
   "homepage": "https://github.com/adessoSE/vite-plugin-legacy-js-concat",

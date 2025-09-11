@@ -27,8 +27,6 @@ jobs:
 
       - name: Run a dry-run publish to validate the package
         run: npm publish --dry-run
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
 
   # --------------------------------------------------
   # Job 2: Publish the package after manual approval
@@ -59,5 +57,3 @@ jobs:
 
       - name: Publish package to NPM
         run: npm publish  --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_AUTH_TOKEN }}
