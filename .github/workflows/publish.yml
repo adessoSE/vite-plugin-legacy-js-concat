@@ -42,7 +42,7 @@ jobs:
       
     environment:
       name: npm-publish
-      url: https://www.npmjs.com/package/@adesso-se/@adesso_se/vite-plugin-legacy-js-concat
+      url: https://www.npmjs.com/package/@adesso-se/vite-plugin-legacy-js-concat
 
     steps:
       - name: Checkout repository

@@ -17,7 +17,7 @@ export function legacyConcat(options) {
     for (const file of options.files) {
       const filePath = path.resolve(process.cwd(), file);
       if (!fs.existsSync(filePath)) {
-        const errorMessage = `[@adesso_se/vite-plugin-legacy-js-concat] File not found: ${file}`;
+        const errorMessage = `[@adesso-se/vite-plugin-legacy-js-concat] File not found: ${file}`;
         if (context && context.error) {
           context.error(errorMessage);
         } else {
@@ -30,7 +30,7 @@ export function legacyConcat(options) {
   };
 
   return {
-    name: "@adesso_se/vite-plugin-legacy-js-concat",
+    name: "@adesso-se/vite-plugin-legacy-js-concat",
 
     buildStart() {
       if (checkFilesExist(this)) {
